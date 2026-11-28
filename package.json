@@ -1,6 +1,6 @@
 {
   "name": "io.github.kisaragieffective.linux-vulkan-on-unity",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Forces Render Backend to be Vulkan, even if there's VRChat's SDK.",
   "displayName": "Vulkan on Linux for VRChat SDKs' Users",
   "unity": "2022.3",
